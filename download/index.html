@@ -6,12 +6,12 @@
     <title>UniVerse | iOS ve Android</title>
     <meta
       name="description"
-      content="UniVerse indirme sayfasi. iOS surumunu hemen indirebilir, Android surumunun yayin bilgisini buradan takip edebilirsin."
+      content="UniVerse indirme sayfasi. iOS ve Android surumlerini hemen indirebilirsin."
     />
     <meta property="og:title" content="UniVerse | Universite Toplulugu" />
     <meta
       property="og:description"
-      content="UniVerse iOS surumu hazir. Android surumu cok yakinda."
+      content="UniVerse iOS ve Android surumleri hazir."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://cayankuzu.github.io/uniVerse_web/download/" />
@@ -198,8 +198,7 @@
         font-weight: 700;
       }
 
-      .pill-live::before,
-      .pill-soon::before {
+      .pill-live::before {
         content: "";
         width: 8px;
         height: 8px;
@@ -210,11 +209,6 @@
       .pill-live::before {
         background: #2ec78d;
         box-shadow: 0 0 0 6px rgba(46, 199, 141, 0.14);
-      }
-
-      .pill-soon::before {
-        background: #6f8dd7;
-        box-shadow: 0 0 0 6px rgba(111, 141, 215, 0.14);
       }
 
       .app-card {
@@ -278,8 +272,7 @@
         gap: 12px;
       }
 
-      .card-cta,
-      .card-cta-disabled {
+      .card-cta {
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -299,24 +292,10 @@
         box-shadow: 0 18px 34px rgba(45, 99, 246, 0.22);
       }
 
-      .card-cta-disabled {
-        background: rgba(207, 220, 247, 0.74);
-        color: #6780bb;
-        cursor: not-allowed;
-      }
-
       .cta-icon {
         width: 20px;
         height: 20px;
         flex: 0 0 auto;
-      }
-
-      .action-note {
-        margin: 0;
-        padding: 0 4px;
-        color: var(--muted);
-        font-size: 13px;
-        line-height: 1.6;
       }
 
       .footer-note {
@@ -357,8 +336,7 @@
           flex-basis: 100%;
         }
 
-        .card-cta,
-        .card-cta-disabled {
+        .card-cta {
           width: 100%;
         }
       }
@@ -415,14 +393,13 @@
           <p class="eyebrow">Paylasilan baglanti</p>
           <h1>UniVerse'i indir.</h1>
           <p class="lead">
-            Uygulamadan paylasilan baglanti buraya iner. iOS surumunu hemen
-            indirebilir, Android surumunun yayin durumunu da bu sayfadan takip
-            edebilirsin.
+            Uygulamadan paylasilan baglanti buraya iner. iOS ve Android
+            surumlerini hemen indirebilirsin.
           </p>
 
           <div class="pill-row" aria-label="Platform durumu">
             <span class="pill pill-live">iOS yayinda</span>
-            <span class="pill pill-soon">Android cok yakinda</span>
+            <span class="pill pill-live">Android yayinda</span>
           </div>
 
           <div class="app-card">
@@ -450,20 +427,20 @@
                 <span>iOS icin indir</span>
               </a>
 
-              <button class="card-cta-disabled" type="button" disabled>
+              <a
+                class="card-cta"
+                href="https://play.google.com/store/apps/details?id=com.ogrencisosyalagi.app"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path
                     fill="currentColor"
                     d="M3.61 2.99 13.8 13.18l3.51-3.51L3.61 2.99Zm14.84 7.33-3.48 3.48 3.48 3.48c1.44-.79 2.43-1.98 2.43-3.48 0-1.5-.99-2.69-2.43-3.48ZM2.99 3.61A3.42 3.42 0 0 0 2 6v12c0 1.01.39 1.92 1.03 2.61l9.87-9.87L2.99 3.61Zm11.18 11.18-9.88 9.88A3.39 3.39 0 0 0 6 22l11.26-6.5-3.09-3.09Z"
                   />
                 </svg>
-                <span>Android cok yakinda</span>
-              </button>
-
-              <p class="action-note">
-                Android surumu henuz yayinda degil. Hazir oldugunda bu alan
-                dogrudan aktif indirme butonuna donecek.
-              </p>
+                <span>Android icin indir</span>
+              </a>
             </div>
           </div>
 
