@@ -1,0 +1,18 @@
+{
+  "name": "UniVerse",
+  "short_name": "UniVerse",
+  "description": "Kampüs hayatın, tek bir evrende.",
+  "start_url": "/uniVerse_web/",
+  "scope": "/uniVerse_web/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/uniVerse_web/assets/app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
