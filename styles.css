@@ -374,6 +374,7 @@ h3 {
 
 .phone-screen {
   position: relative;
+  display: block;
   width: 270px;
   height: 600px;
   overflow: hidden;
