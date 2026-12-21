@@ -2,7 +2,9 @@
   "use strict";
 
   var APP_STORE_URL = "https://apps.apple.com/tr/app/universe-app/id6761912452?l=tr";
+  var PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.ogrencisosyalagi.app";
   var SUPPORT_EMAIL = "memodee333@gmail.com";
+  var IS_ANDROID = /android/i.test(String(navigator.userAgent || ""));
 
   function collectAuthParams() {
     var params = new URLSearchParams(window.location.search);
@@ -74,7 +76,7 @@
       progress.forEach(function (dot, dotIndex) {
         dot.classList.toggle("is-active", dotIndex === index);
       });
-      if (caption) caption.textContent = images[index].getAttribute("data-label") + " · Önizlemeyi aç";
+      if (caption) caption.textContent = images[index].getAttribute("data-label") + " · Uygulamayı indir";
     }
 
     function stop() {
@@ -359,4 +361,25 @@
   document.querySelectorAll("[data-app-store]").forEach(function (link) {
     link.setAttribute("href", APP_STORE_URL);
   });
+  document.querySelectorAll("[data-play-store]").forEach(function (link) {
+    link.setAttribute("href", PLAY_STORE_URL);
+  });
+  document.querySelectorAll("[data-smart-store]").forEach(function (link) {
+    link.setAttribute("href", IS_ANDROID ? PLAY_STORE_URL : APP_STORE_URL);
+    link.textContent = IS_ANDROID ? "Google Play’den indir" : "App Store’dan indir";
+  });
+  if (IS_ANDROID) {
+    var heroActions = document.querySelector("[data-hero-store-actions]");
+    if (heroActions) {
+      var appLink = heroActions.querySelector("[data-app-store]");
+      var playLink = heroActions.querySelector("[data-play-store]");
+      if (appLink && playLink) {
+        playLink.classList.remove("btn-secondary");
+        playLink.classList.add("btn-primary");
+        appLink.classList.remove("btn-primary");
+        appLink.classList.add("btn-secondary");
+        heroActions.insertBefore(playLink, appLink);
+      }
+    }
+  }
 })();
